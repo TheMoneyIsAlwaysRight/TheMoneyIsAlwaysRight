@@ -11,6 +11,7 @@
 
 ## 🎖️ 자격증
 * 😎 **정보처리기사** (Engineer Information Processing)
+* 😎 **정보처리산업기사** (Engineer Information Processing)
 * 😎 **SQLD** (SQL Developer)
 * 😎 **한국사능력검정시험 1급** (Korean History Proficiency Test : Level 1)
 
